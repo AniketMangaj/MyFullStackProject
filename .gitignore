@@ -1,0 +1,28 @@
+### Spring Boot / Maven ###
+backend/target/
+backend/.idea/
+backend/.mvn/
+backend/.project
+backend/.classpath
+backend/.settings/
+
+### Java ###
+*.log
+*.jar
+*.war
+*.iml
+
+### React ###
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.parcel-cache
+frontend/.next/
+frontend/.turbo/
+
+### OS / System Files ###
+.DS_Store
+Thumbs.db
+
+### VS Code ###
+.vscode/
